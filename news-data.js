@@ -16,6 +16,16 @@
     //   url       : '/news/{slug}'
     window.WA_NEWS_DATA = [
     {
+        slug: '2027-coejeoimgeum-geupeyopyo',
+        title: '최저임금 2027, 1월 급여표에 반영하기 전에 확인할 것',
+        category: '실무팁',
+        date: '2026-11-29',
+        summary: '2027년 최저임금은 시간급 10,700원, 월 환산 2,236,300원(209시간 기준)입니다. 이 금액을 기준으로 급여표 반영 전 확인할 항목(209시간 구조, 수습 감액 요건, 주휴수당 포함 관계, 4대보험·인건비 영향을 정리했습니다.',
+        cover: '',
+        url: 'news/2027-coejeoimgeum-geupeyopyo.html'
+    },
+
+    {
         slug: 'yeonmal-jeongsan-miriboegi-gyeongni',
         title: '연말정산 미리보기, 경리가 12월 전에 직원에게 안내할 것',
         category: '실무팁',
