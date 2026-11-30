@@ -16,6 +16,16 @@
     //   url       : '/news/{slug}'
     window.WA_NEWS_DATA = [
     {
+        slug: 'segeumgyesanseo-balsaeng-sigi',
+        title: '세금계산서 발행 시기, 언제 끊어야 하나',
+        category: '실무팁',
+        date: '2026-11-30',
+        summary: '세금계산서 발행 시기를 공급 시기와 발행 시기로 나눠 정리했습니다. 공급일과 발행일이 어긋나는 경우, 선발행·후발행이 필요한 상황, 월 마감에서 확인할 항목을 다룹니다. 공급시기 판단은 세무사 영역입니다.',
+        cover: '',
+        url: 'news/segeumgyesanseo-balsaeng-sigi.html'
+    },
+
+    {
         slug: '2027-coejeoimgeum-geupeyopyo',
         title: '최저임금 2027, 1월 급여표에 반영하기 전에 확인할 것',
         category: '실무팁',
