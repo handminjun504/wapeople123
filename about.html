@@ -801,7 +801,9 @@
                     });
                 }).catch(function(error) {
                     console.error('reCAPTCHA 오류:', error);
-                    alert('❌ 봇 확인에 실패했습니다. 페이지를 새로고침하고 다시 시도해주세요.');
+                    window.dataLayer = window.dataLayer || [];
+                    window.dataLayer.push({'event': 'form_fail'});
+                    alert('지금 신청 접수가 지연되고 있습니다.\n\n번거롭지만 1566-2687로 전화 주시면 바로 도와드리겠습니다.\n(평일 09:00~18:00)');
                     submitButton.disabled = false;
                     submitButton.innerHTML = originalButtonText;
                 });
