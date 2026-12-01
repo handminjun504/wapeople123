@@ -16,6 +16,16 @@
     //   url       : '/news/{slug}'
     window.WA_NEWS_DATA = [
     {
+        slug: 'helsgiang-hoewongwon-gangsa-jeongsan',
+        title: '헬스장·필라테스 경리, 회원권과 강사 정산은 이렇게 맞춥니다',
+        category: '실무팁',
+        date: '2026-12-01',
+        summary: '헬스장·필라테스에서 회원권 결제·이월·환불·양도를 대사하고 강사료를 정산하는 절차를 정리했습니다. 월 마감에서 확인할 세 줄과 기록 방법을 다룹니다. 환불 규정과 근로조건 판단은 전문가 영역입니다.',
+        cover: '',
+        url: 'news/helsgiang-hoewongwon-gangsa-jeongsan.html'
+    },
+
+    {
         slug: 'segeumgyesanseo-balsaeng-sigi',
         title: '세금계산서 발행 시기, 언제 끊어야 하나',
         category: '실무팁',
