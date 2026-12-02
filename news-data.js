@@ -16,6 +16,16 @@
     //   url       : '/news/{slug}'
     window.WA_NEWS_DATA = [
     {
+        slug: 'bugase-singo-cheotju-sunseo',
+        title: '부가세 신고, 12월 첫 주에 끝내는 순서',
+        category: '실무팁',
+        date: '2026-12-02',
+        summary: '부가세 2기 확정신고를 12월 첫 주에 정리해 두는 실행 순서를 담았습니다. 자료 마감, 신고서 작성, 검토 요청, 납부 준비를 순서대로 정리했습니다. 납부·환급 금액 판단은 세무사 영역입니다.',
+        cover: '',
+        url: 'news/bugase-singo-cheotju-sunseo.html'
+    },
+
+    {
         slug: 'helsgiang-hoewongwon-gangsa-jeongsan',
         title: '헬스장·필라테스 경리, 회원권과 강사 정산은 이렇게 맞춥니다',
         category: '실무팁',
