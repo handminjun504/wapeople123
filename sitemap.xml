@@ -103,6 +103,12 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://wapeople.kr/manual/gyeongrinara-account-link</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://wapeople.kr/manual/sonik-bogoseo</loc>
     <lastmod>2026-10-28</lastmod>
     <changefreq>monthly</changefreq>
