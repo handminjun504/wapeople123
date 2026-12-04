@@ -16,6 +16,16 @@
     //   url       : '/news/{slug}'
     window.WA_NEWS_DATA = [
     {
+        slug: 'yeonmal-gansohwa-jaryo-junbi',
+        title: '연말정산 간소화자료, 1월에 몰리기 전에 준비할 것',
+        category: '실무팁',
+        date: '2026-12-04',
+        summary: '연말정산 간소화자료가 열리기 전에 경리가 준비해 둘 항목을 정리했습니다. 직원별 제출 서류 목록, 작년 자료 대조, 누락 예상 항목, 1월 첫 주 실행 순서를 다룹니다. 공제 판단은 세무사 영역입니다.',
+        cover: '',
+        url: 'news/yeonmal-gansohwa-jaryo-junbi.html'
+    },
+
+    {
         slug: 'bugase-singo-cheotju-sunseo',
         title: '부가세 신고, 12월 첫 주에 끝내는 순서',
         category: '실무팁',
