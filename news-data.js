@@ -16,6 +16,16 @@
     //   url       : '/news/{slug}'
     window.WA_NEWS_DATA = [
     {
+        slug: 'gyeongri-12wol-eopmu-jeongri',
+        title: '12월에 끝내야 하는 경리 업무 정리',
+        category: '실무팁',
+        date: '2026-12-05',
+        summary: '12월 10일 원천세, 연말정산 준비, 재고 실사, 가지급금 정리까지 12월에 끝내야 하는 경리 업무를 한 장으로 묶었습니다. 대표가 직접 볼 항목과 장부 담당자 몫을 나눠 체크리스트로 정리했습니다. 세무 판단은 세무사 영역입니다.',
+        cover: '',
+        url: 'news/gyeongri-12wol-eopmu-jeongri.html'
+    },
+
+    {
         slug: 'yeonmal-gansohwa-jaryo-junbi',
         title: '연말정산 간소화자료, 1월에 몰리기 전에 준비할 것',
         category: '실무팁',
