@@ -16,6 +16,16 @@
     //   url       : '/news/{slug}'
     window.WA_NEWS_DATA = [
     {
+        slug: 'sangyeogeum-seonggwageup-woncheonse',
+        title: '상여금·성과급, 원천세와 4대보험은 어떻게 달라지나',
+        category: '실무팁',
+        date: '2026-12-06',
+        summary: '상여금·성과급을 지급할 때 원천세와 4대보험, 급여대장 표기가 어떻게 달라지는지 정리했습니다. 지급 시점과 귀속월, 보험별 반영 시점 차이, 명세서 표기 방법을 다룹니다. 세액 계산과 공제 판단은 세무사 영역입니다.',
+        cover: '',
+        url: 'news/sangyeogeum-seonggwageup-woncheonse.html'
+    },
+
+    {
         slug: 'gyeongri-12wol-eopmu-jeongri',
         title: '12월에 끝내야 하는 경리 업무 정리',
         category: '실무팁',
