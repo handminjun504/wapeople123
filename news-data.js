@@ -16,6 +16,16 @@
     //   url       : '/news/{slug}'
     window.WA_NEWS_DATA = [
     {
+        slug: 'yutyubeo-keurieiteo-jeongsan',
+        title: '유튜버 정산, 플랫폼·광고·협찬·굿즈 네 갈래로 나눠 봅니다',
+        category: '실무팁',
+        date: '2026-12-08',
+        summary: '유튜버 수익을 정산하는 네 갈래(플랫폼 수익·광고·협찬·굿즈)와 정산 주기, 통장 대사, 증빙 처리 경계를 정리했습니다. 수익 구분과 세무 처리는 세무사 영역입니다.',
+        cover: '',
+        url: 'news/yutyubeo-keurieiteo-jeongsan.html'
+    },
+
+            {
         slug: 'sangyeogeum-seonggwageup-woncheonse',
         title: '상여금·성과급, 원천세와 4대보험은 어떻게 달라지나',
         category: '실무팁',
