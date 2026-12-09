@@ -6,7 +6,7 @@
     "sync:reviews": "node scripts/generate-review-data.js",
     "prerender": "node scripts/prerender-static.js",
     "seo": "node scripts/generate-seo-files.js",
-    "build": "npm run sync:reviews && npm run prerender && npm run seo && tailwindcss -i ./src/input.css -o ./dist/output.css --minify",
+    "build": "npm run sync:reviews && npm run prerender && npm run seo && tailwindcss -i ./src/input.css -o ./dist/output.css --minify && node scripts/trigger-v2-deploy.js",
     "watch": "tailwindcss -i ./src/input.css -o ./dist/output.css --watch"
   },
   "keywords": [],
