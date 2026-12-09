@@ -10,6 +10,10 @@
         'utm_content',
         'utm_term',
         'gclid',
+        'gbraid',
+        'wbraid',
+        'gad_source',
+        'gad_campaignid',
         'fbclid',
         'ttclid',
         'msclkid',
@@ -70,16 +74,26 @@
         return Boolean(data.utm_source || data.utm_medium || data.utm_campaign || data.utm_content || data.utm_term);
     }
 
+    // 광고 클릭 ID 가 붙은 방문은 referrer(google.com)만 보면 organic 으로 잘못 잡히므로 utm 다음 순위로 cpc 로 본다.
+    function inferFromClickId(data) {
+        if (data.gclid || data.gbraid || data.wbraid || data.gad_source) {
+            return { source: 'google', medium: 'cpc', campaign: data.gad_campaignid || '' };
+        }
+        if (data.msclkid) return { source: 'bing', medium: 'cpc', campaign: '' };
+        return null;
+    }
+
     function buildAttribution() {
         var saved = safeParse(localStorage.getItem(STORAGE_KEY));
         var incoming = readQueryAttribution();
         var referrer = document.referrer || '';
         var inferred = inferFromReferrer(referrer);
+        var paid = inferFromClickId(incoming);
         var timestamp = nowIso();
 
-        var latestSource = incoming.utm_source || saved.latest_source || inferred.source || 'direct';
-        var latestMedium = incoming.utm_medium || saved.latest_medium || inferred.medium || 'none';
-        var latestCampaign = incoming.utm_campaign || saved.latest_campaign || '(not set)';
+        var latestSource = incoming.utm_source || (paid && paid.source) || saved.latest_source || inferred.source || 'direct';
+        var latestMedium = incoming.utm_medium || (paid && paid.medium) || saved.latest_medium || inferred.medium || 'none';
+        var latestCampaign = incoming.utm_campaign || (paid && paid.campaign) || saved.latest_campaign || '(not set)';
 
         var firstSource = saved.first_source || latestSource;
         var firstMedium = saved.first_medium || latestMedium;
@@ -98,6 +112,10 @@
             utm_content: incoming.utm_content || saved.utm_content || '',
             utm_term: incoming.utm_term || saved.utm_term || '',
             gclid: incoming.gclid || saved.gclid || '',
+            gbraid: incoming.gbraid || saved.gbraid || '',
+            wbraid: incoming.wbraid || saved.wbraid || '',
+            gad_source: incoming.gad_source || saved.gad_source || '',
+            gad_campaignid: incoming.gad_campaignid || saved.gad_campaignid || '',
             fbclid: incoming.fbclid || saved.fbclid || '',
             ttclid: incoming.ttclid || saved.ttclid || '',
             msclkid: incoming.msclkid || saved.msclkid || '',
@@ -158,6 +176,9 @@
             first_visit_at: attribution.first_visit_at || '',
             last_visit_at: attribution.last_visit_at || nowIso(),
             gclid: attribution.gclid || '',
+            gbraid: attribution.gbraid || '',
+            wbraid: attribution.wbraid || '',
+            gad_campaignid: attribution.gad_campaignid || '',
             fbclid: attribution.fbclid || '',
             ttclid: attribution.ttclid || '',
             msclkid: attribution.msclkid || '',
