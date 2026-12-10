@@ -16,6 +16,16 @@
     //   url       : '/news/{slug}'
     window.WA_NEWS_DATA = [
     {
+        slug: 'mijigeup-seongeup-biyong',
+        title: '미지급비용·선급비용, 12월에 세워두면 1월 결산이 가벼워집니다',
+        category: '실무팁',
+        date: '2026-12-10',
+        summary: '미지급비용과 선급비용을 12월에 어떻게 세우고 1월에 어떻게 반제하는지 절차로 정리했습니다. 발생 근거 남기기, 계정과 귀속월 정하는 순서, 반제·상계 확인 항목을 다룹니다. 손금 시기와 증빙 요건 판단은 세무사 영역입니다.',
+        cover: '',
+        url: 'news/mijigeup-seongeup-biyong.html'
+    },
+
+    {
         slug: 'yutyubeo-keurieiteo-jeongsan',
         title: '유튜버 정산, 플랫폼·광고·협찬·굿즈 네 갈래로 나눠 봅니다',
         category: '실무팁',
