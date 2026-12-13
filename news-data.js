@@ -16,6 +16,16 @@
     //   url       : '/news/{slug}'
     window.WA_NEWS_DATA = [
     {
+        slug: 'eopmuyong-seungyongcha-unhaeng-girok',
+        title: '업무용 승용차, 연말에 운행기록과 비용을 맞춰두는 순서',
+        category: '실무팁',
+        date: '2026-12-13',
+        summary: '업무용 승용차를 연말에 정리하는 순서를 운행일지 마감, 근거 네 갈래(운행기록·주유·정비·보험), 1월에 세무사에게 넘길 서류 묶음으로 정리했습니다. 업무 사용 판정과 손금 처리는 세무사 영역입니다.',
+        cover: '',
+        url: 'news/eopmuyong-seungyongcha-unhaeng-girok.html'
+    },
+
+    {
         slug: 'mijigeup-seongeup-biyong',
         title: '미지급비용·선급비용, 12월에 세워두면 1월 결산이 가벼워집니다',
         category: '실무팁',
