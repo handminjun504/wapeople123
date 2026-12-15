@@ -16,6 +16,16 @@
     //   url       : '/news/{slug}'
     window.WA_NEWS_DATA = [
     {
+        slug: 'byeongwon-wonmu-magam-sunseo',
+        title: '병원·의원 원무 마감, 급여 확정과 어긋날 때 맞추는 순서',
+        category: '실무팁',
+        date: '2026-12-15',
+        summary: '병원·의원 원무 마감과 급여 확정의 기준일이 어긋나는 자리를 정리했습니다. 월말 순서, 월말 입·퇴사 처리, 시점을 맞추는 세 줄 표와 인계표를 다룹니다. 수가·진료비와 급여·보험 판단은 의료·노무·세무 영역입니다.',
+        cover: '',
+        url: 'news/byeongwon-wonmu-magam-sunseo.html'
+    },
+
+    {
         slug: 'eopmuyong-seungyongcha-unhaeng-girok',
         title: '업무용 승용차, 연말에 운행기록과 비용을 맞춰두는 순서',
         category: '실무팁',
