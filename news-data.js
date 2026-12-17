@@ -16,6 +16,16 @@
     //   url       : '/news/{slug}'
     window.WA_NEWS_DATA = [
     {
+        slug: 'saeopjang-ijeon-seoryu-singo',
+        title: '사업장을 옮길 때, 경리가 챙기는 서류와 신고',
+        category: '실무팁',
+        date: '2026-12-17',
+        summary: '사업장을 옮길 때 챙길 서류와 순서를 정리했습니다. 이전 전 임대차·등기 서류, 사업자등록 정정, 4대보험 사업장 소재지 변경, 근무장소 변경 통지, 이전 후 주소 일괄 변경을 다룹니다. 신고 의무 판단은 세무사·행정사 영역입니다.',
+        cover: '',
+        url: 'news/saeopjang-ijeon-seoryu-singo.html'
+    },
+
+    {
         slug: 'byeongwon-wonmu-magam-sunseo',
         title: '병원·의원 원무 마감, 급여 확정과 어긋날 때 맞추는 순서',
         category: '실무팁',
